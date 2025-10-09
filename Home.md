@@ -1,7 +1,7 @@
 ## Home
 Welcome to the powsybl-open-rao wiki!
 ## Documentation
-See https://powsybl.readthedocs.io/projects/openrao/en/stable/
+See [OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/stable/).
 ## Developer's Guide
 ### Migration guides
 * farao-core 4.6.0 : https://github.com/powsybl/powsybl-open-rao/wiki/Migration-guide-4.2.6
