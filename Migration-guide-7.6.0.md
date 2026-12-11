@@ -187,4 +187,4 @@ Deprecated members still work in 7.6.0 but must not be used in new code.
 
 ## Dependencies
 
-- `powsybl-core` is bumped to **7.5.0**, `powsybl-entsoe` to **3.5.0**, `powsybl-open-loadflow` to **2.5.0**.
+- `powsybl-core` is bumped to **7.5.0**, `powsybl-entsoe` to **3.5.0**, `powsybl-open-loadflow` to **3.0.0**.
